@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Username Lookup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <p class="eyebrow">Multi-platform lookup</p>
+      <h1>Find accounts by username</h1>
+      <p class="lede">
+        Search the username you enter across popular social and service platforms. Each result is
+        presented as a ready-to-click link so you can quickly open the profile if it exists.
+      </p>
+    </header>
+
+    <form id="lookup-form">
+      <label for="username">Username</label>
+      <div class="field-row">
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="e.g. sekaDev"
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Search</button>
+      </div>
+      <p class="helper">If the name includes non-Latin characters or spaces, try a simplified version.</p>
+    </form>
+
+    <div id="results" class="platform-grid" aria-live="polite"></div>
+
+    <section class="note">
+      <h2>Platform list</h2>
+      <p>
+        Each card links directly to the username’s profile on that platform. The badge above the title
+        reflects a quick health check via the <a href="https://r.jina.ai/" target="_blank" rel="noopener">r.jina.ai</a> proxy:
+        green dot = Status: Active, red dot = Status: Inactive (404 or a missing page), gray dot = Status: Unknown.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
